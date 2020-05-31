@@ -12,7 +12,7 @@
 * 테스트관련 : test
 * 주석관련 : comment
 * 경고수정: warning
-* 코드의 가독성 높이기 : cleancode
+* 코드의 가독성 높이기 : cleancode (기능과 상관없이)
 
 [Branch_name 참고자료](https://gmlwjd9405.github.io/2018/05/11/types-of-git-branch.html)
 
