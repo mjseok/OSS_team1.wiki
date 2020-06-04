@@ -1,6 +1,3 @@
-# Tic-Tac-Toe
-Tic-Tac-Toe Game in C lanuage
-혼자서도 즐길 수 있으며 친구와 함께 즐길 수도 있다.
 ## Team 1
 ### Team Member
 
