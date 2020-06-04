@@ -1,14 +1,29 @@
 # Tic-Tac-Toe
-Tic-Tac-Toe Game 
-## Team Member
-**Seok Minji**
--[**minji**](https://github.com/minji)
-**Kim Seohyeon**
--[**seohyeonKK**](https://github.com/seohyeonKK)
-**Park Chaeeun**
--[**C**](https://github.com/minji)
-**Seok Minji**
--[**minji**](https://github.com/minji)
-@cherry2030
-@hanzzb
-@seohyonKK
+Tic-Tac-Toe Game in C lanuage
+혼자서도 즐길 수 있으며 친구와 함께 즐길 수도 있다.
+## Team 1
+### Team Member
+
+**Seok MinJi**
+
+- [**@mjseok**](https://github.com/mjseok)   
+- <mjseok98@gmail.com>   
+
+
+**Kim SeoHyeon**
+
+- [**@seohyeonKK**](https://github.com/seohyeonKK)   
+- <sts05158@gmail.com>   
+
+
+**Park ChaeEun**
+
+- [**@cherry2030**](https://github.com/cherry2030)   
+- <cherry2030@naver.com>   
+
+
+**Han JiWon**
+- [**@hanzzb**](https://github.com/hanzzbk)   
+- <hellojione2@gmail.com>   
+
+
