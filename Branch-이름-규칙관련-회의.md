@@ -9,7 +9,6 @@
 * 오류수정 : error
 * 함수관련 : function
 * 변수관련 : variable
-* 테스트관련 : test
 * 주석관련 : comment
 * 경고수정: warning
 * 코드의 가독성 높이기 : cleancode (기능과 상관없이)
